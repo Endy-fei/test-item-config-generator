@@ -1,0 +1,238 @@
+{
+  "ROSTemplateFormatVersion": "2015-09-01",
+  "Description": "测试项配置文件生成器",
+  "Parameters": {
+    "BucketName": {
+      "Type": "String",
+      "Description": "OSS存储桶名称"
+    },
+    "CodeObjectName": {
+      "Type": "String",
+      "Default": "code/app.zip",
+      "Description": "函数代码包在OSS中的对象路径"
+    },
+    "DefaultUserId": {
+      "Type": "String",
+      "Default": "admin",
+      "Description": "默认管理员工号"
+    },
+    "DefaultUserName": {
+      "Type": "String",
+      "Default": "admin",
+      "Description": "默认管理员姓名（须为 ASCII；ROS FC3 环境变量含中文会导致 CreateFunction unexpected EOF；应用内可将 admin 显示为管理员）"
+    },
+    "CustomDomain": {
+      "Type": "String",
+      "Default": "",
+      "Description": "自定义域名，留空则不配置"
+    },
+    "DnsZoneName": {
+      "Type": "String",
+      "Default": "",
+      "Description": "阿里云DNS托管域名"
+    },
+    "DnsRR": {
+      "Type": "String",
+      "Default": "",
+      "Description": "DNS主机记录"
+    },
+    "LicensePrivateKeys": {
+      "Type": "String",
+      "Default": "{}",
+      "NoEcho": true,
+      "Description": "可选回退：内联私钥 JSON 或 b64:...。日常请用 OSS（LicenseKeysOssObject）；勿塞大包以免超过 FC 环境变量 4KB"
+    },
+    "LicenseKeysOssObject": {
+      "Type": "String",
+      "Default": "secrets/license-private-keys.json",
+      "Description": "OSS 上多版本私钥 JSON 对象路径（桶同 BucketName）"
+    },
+    "OssRegion": {
+      "Type": "String",
+      "Default": "cn-hangzhou",
+      "Description": "OSS 区域（不含 oss- 前缀），供函数读私钥"
+    },
+    "OssPublicHost": {
+      "Type": "String",
+      "Default": "",
+      "Description": "对象存储对外 HTTPS 域名。留空时签名仍使用桶的默认域名"
+    },
+    "DeployTimestamp": {
+      "Type": "String",
+      "Default": "0",
+      "Description": "每次部署刷新的时间戳，用于在 OSS 对象路径不变时强制更新函数配置/拉取代码"
+    }
+  },
+  "Conditions": {
+    "UseDns": {
+      "Fn::And": [
+        { "Fn::Not": { "Fn::Equals": ["", { "Ref": "DnsZoneName" }] } },
+        { "Fn::Not": { "Fn::Equals": ["", { "Ref": "DnsRR" }] } }
+      ]
+    },
+    "UseCustomDomain": {
+      "Fn::Not": { "Fn::Equals": ["", { "Ref": "CustomDomain" }] }
+    }
+  },
+  "Resources": {
+    "OtsInstance": {
+      "Type": "ALIYUN::OTS::Instance",
+      "Properties": {
+        "InstanceName": {
+          "Fn::Join": ["-", ["cfg", { "Fn::Select": ["-1", { "Fn::Split": ["-", { "Ref": "ALIYUN::StackId" }] }] }]]
+        },
+        "Network": "NORMAL",
+        "ClusterType": "HYBRID"
+      }
+    },
+    "OtsTable": {
+      "Type": "ALIYUN::OTS::Table",
+      "DependsOn": ["OtsInstance"],
+      "Properties": {
+        "InstanceName": { "Fn::GetAtt": ["OtsInstance", "InstanceName"] },
+        "TableName": "AppData",
+        "PrimaryKey": [{ "Name": "dataKey", "Type": "STRING" }],
+        "TimeToLive": -1,
+        "MaxVersions": 1
+      }
+    },
+    "FcRole": {
+      "Type": "ALIYUN::RAM::Role",
+      "Properties": {
+        "RoleName": {
+          "Fn::Join": ["-", ["config-app", { "Fn::Select": ["-1", { "Fn::Split": ["-", { "Ref": "ALIYUN::StackId" }] }] }, "role"]]
+        },
+        "Description": "FC role for OTS and OSS access",
+        "AssumeRolePolicyDocument": {
+          "Statement": [{ "Action": "sts:AssumeRole", "Effect": "Allow", "Principal": { "Service": ["fc.aliyuncs.com"] } }],
+          "Version": "1"
+        }
+      }
+    },
+    "FcRolePolicies": {
+      "Count": 2,
+      "Type": "ALIYUN::RAM::AttachPolicyToRole",
+      "Properties": {
+        "PolicyType": "System",
+        "RoleName": { "Fn::GetAtt": ["FcRole", "RoleName"] },
+        "PolicyName": {
+          "Fn::Select": [{ "Ref": "ALIYUN::Index" }, ["AliyunOSSFullAccess", "AliyunOTSFullAccess"]]
+        }
+      },
+      "DependsOn": ["FcRole"]
+    },
+    "AppFunction": {
+      "Type": "ALIYUN::FC3::Function",
+      "DependsOn": ["FcRole", "FcRolePolicies", "OtsTable"],
+      "Properties": {
+        "FunctionName": {
+          "Fn::Join": ["-", ["config-app", { "Fn::Select": ["-1", { "Fn::Split": ["-", { "Ref": "ALIYUN::StackId" }] }] }]]
+        },
+        "Description": "TestItem Config Generator with online license issuer",
+        "Runtime": "nodejs20",
+        "Handler": "index.handler",
+        "Timeout": 30,
+        "MemorySize": 256,
+        "Cpu": 0.25,
+        "DiskSize": 512,
+        "InternetAccess": true,
+        "Role": { "Fn::GetAtt": ["FcRole", "Arn"] },
+        "InstanceLifecycleConfig": {
+          "Initializer": {
+            "Handler": "index.initializer",
+            "Timeout": 30
+          }
+        },
+        "EnvironmentVariables": {
+          "OTSINSTANCE": { "Fn::GetAtt": ["OtsInstance", "InstanceName"] },
+          "OTSENDPOINT": { "Fn::GetAtt": ["OtsInstance", "PublicEndpoint"] },
+          "DEFAULTUSERNAME": { "Ref": "DefaultUserName" },
+          "DEFAULTUSERID": { "Ref": "DefaultUserId" },
+          "DEFAULTPASSWORDHASH": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+          "PORT": "19000",
+          "LICENSEPRIVATEKEYS": { "Ref": "LicensePrivateKeys" },
+          "LICENSEKEYSOSSBUCKET": { "Ref": "BucketName" },
+          "LICENSEKEYSOSSOBJECT": { "Ref": "LicenseKeysOssObject" },
+          "LICENSEKEYSOSSREGION": { "Ref": "OssRegion" },
+          "LICENSEKEYSOSSHOST": { "Ref": "OssPublicHost" },
+          "DEPLOYTS": { "Ref": "DeployTimestamp" }
+        },
+        "Code": {
+          "OssBucketName": { "Ref": "BucketName" },
+          "OssObjectName": { "Ref": "CodeObjectName" }
+        }
+      }
+    },
+    "HttpTrigger": {
+      "Type": "ALIYUN::FC3::Trigger",
+      "DependsOn": ["AppFunction"],
+      "Properties": {
+        "FunctionName": { "Fn::GetAtt": ["AppFunction", "FunctionName"] },
+        "TriggerName": "http-trigger",
+        "TriggerType": "http",
+        "TriggerConfig": {
+          "AuthType": "anonymous",
+          "Methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"]
+        }
+      }
+    },
+    "DnsRecord": {
+      "Type": "ALIYUN::DNS::DomainRecord",
+      "Condition": "UseDns",
+      "DependsOn": ["HttpTrigger"],
+      "Properties": {
+        "DomainName": { "Ref": "DnsZoneName" },
+        "RR": { "Ref": "DnsRR" },
+        "Type": "CNAME",
+        "TTL": 600,
+        "Value": {
+          "Fn::Join": ["", [{ "Ref": "ALIYUN::AccountId" }, ".", { "Ref": "ALIYUN::Region" }, ".fc.aliyuncs.com"]]
+        }
+      }
+    },
+    "FcCustomDomain": {
+      "Type": "ALIYUN::FC3::CustomDomain",
+      "Condition": "UseCustomDomain",
+      "DependsOn": ["HttpTrigger", "DnsRecord"],
+      "Properties": {
+        "DomainName": { "Ref": "CustomDomain" },
+        "Protocol": "HTTP",
+        "AuthConfig": {
+          "AuthType": "anonymous"
+        },
+        "RouteConfig": {
+          "Routes": [{
+            "Path": "/*",
+            "FunctionName": { "Fn::GetAtt": ["AppFunction", "FunctionName"] },
+            "Qualifier": "LATEST"
+          }]
+        }
+      }
+    }
+  },
+  "Outputs": {
+    "ApiUrl": {
+      "Description": "FC HTTP触发器公网访问地址（系统分配域名）",
+      "Value": { "Fn::GetAtt": ["HttpTrigger", "UrlInternet"] }
+    },
+    "CustomDomainUrl": {
+      "Description": "自定义域名访问地址（仅在配置 CustomDomain 时有效）",
+      "Condition": "UseCustomDomain",
+      "Value": { "Fn::Join": ["", ["http://", { "Ref": "CustomDomain" }]] }
+    },
+    "CnameTarget": {
+      "Description": "CNAME 解析目标（手动配置 DNS 时使用此值）",
+      "Value": {
+        "Fn::Join": ["", [{ "Ref": "ALIYUN::AccountId" }, ".", { "Ref": "ALIYUN::Region" }, ".fc.aliyuncs.com"]]
+      }
+    },
+    "OtsInstance": {
+      "Description": "TableStore 实例名称",
+      "Value": { "Fn::GetAtt": ["OtsInstance", "InstanceName"] }
+    },
+    "FunctionName": {
+      "Description": "FC 函数名称",
+      "Value": { "Fn::GetAtt": ["AppFunction", "FunctionName"] }
+    }
+  }
+}

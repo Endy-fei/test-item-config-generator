@@ -1,0 +1,48 @@
+node_modules
+.DS_Store
+dist
+server/public
+server/data
+server/node_modules
+dist-ssr
+coverage
+*.local
+*.log
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Auto-generated files
+src/auto-imports.d.ts
+src/components.d.ts
+
+# Environment variables
+.env
+.env.*
+
+# 本地开发私钥（勿提交）
+server/keys/
+
+# 由 Profiles/DefaultTestItems.json 在启动或打包时复制
+server/DefaultTestItems.json
+
+# Brainstorm visual companion
+.superpowers/
+
+app.zip
+
+# Let's Encrypt 账户密钥和证书私钥
+.certs/
+
+
+.idea/
+.vscode/
+

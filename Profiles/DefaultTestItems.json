@@ -1,0 +1,1112 @@
+[
+  {
+    "Code": "0000",
+    "Name": "预热试验",
+    "JCtype": 0,
+    "OrderIndex": 0
+  },
+  {
+    "Code": "0001",
+    "Name": "潜动试验",
+    "JCtype": 0,
+    "OrderIndex": 1
+  },
+  {
+    "Code": "0002",
+    "Name": "起动试验",
+    "JCtype": 0,
+    "OrderIndex": 2
+  },
+  {
+    "Code": "0003",
+    "Name": "基本误差试验",
+    "JCtype": 0,
+    "OrderIndex": 3
+  },
+  {
+    "Code": "0004",
+    "Name": "电能表常数试验",
+    "JCtype": 0,
+    "OrderIndex": 4
+  },
+  {
+    "Code": "0005",
+    "Name": "由电源供电的时钟试验(日计时误差)",
+    "JCtype": 0,
+    "OrderIndex": 5
+  },
+  {
+    "Code": "0006",
+    "Name": "费率时段电能示值误差试验（加密机）",
+    "JCtype": 0,
+    "OrderIndex": 6
+  },
+  {
+    "Code": "0007",
+    "Name": "需量示值误差",
+    "JCtype": 0,
+    "OrderIndex": 7
+  },
+  {
+    "Code": "0008",
+    "Name": "一相或两相电压中断试验",
+    "JCtype": 0,
+    "OrderIndex": 8
+  },
+  {
+    "Code": "0010",
+    "Name": "需量示值误差(无认证)",
+    "JCtype": 0,
+    "OrderIndex": 10
+  },
+  {
+    "Code": "0014",
+    "Name": "初始固有误差试验",
+    "JCtype": 0,
+    "OrderIndex": 14
+  },
+  {
+    "Code": "0017",
+    "Name": "电压/电流线路功率消耗试验",
+    "JCtype": 0,
+    "OrderIndex": 17
+  },
+  {
+    "Code": "0018",
+    "Name": "变差要求试验",
+    "JCtype": 0,
+    "OrderIndex": 18
+  },
+  {
+    "Code": "0019",
+    "Name": "负载电流升降变差试验",
+    "JCtype": 0,
+    "OrderIndex": 19
+  },
+  {
+    "Code": "0020",
+    "Name": "误差一致性试验",
+    "JCtype": 0,
+    "OrderIndex": 20
+  },
+  {
+    "Code": "0023",
+    "Name": "电压改变试验",
+    "JCtype": 0,
+    "OrderIndex": 23
+  },
+  {
+    "Code": "0024",
+    "Name": "频率改变试验",
+    "JCtype": 0,
+    "OrderIndex": 24
+  },
+  {
+    "Code": "0025",
+    "Name": "谐波影响试验",
+    "JCtype": 0,
+    "OrderIndex": 25
+  },
+  {
+    "Code": "0026",
+    "Name": "电流和电压电路中谐波-第 5 次谐波试验",
+    "JCtype": 0,
+    "OrderIndex": 26
+  },
+  {
+    "Code": "0029",
+    "Name": "电流电路中的间谐波-脉冲串触发波形试验",
+    "JCtype": 0,
+    "OrderIndex": 29
+  },
+  {
+    "Code": "0030",
+    "Name": "电流电路中的奇次谐波试验（90°相位触发波形）",
+    "JCtype": 0,
+    "OrderIndex": 30
+  },
+  {
+    "Code": "0031",
+    "Name": "交流电流线路中的次谐波试验（电能误差法）",
+    "JCtype": 0,
+    "OrderIndex": 31
+  },
+  {
+    "Code": "0033",
+    "Name": "环境温度改变试验",
+    "JCtype": 0,
+    "OrderIndex": 33
+  },
+  {
+    "Code": "0034",
+    "Name": "电参量测量准确度试验",
+    "JCtype": 0,
+    "OrderIndex": 34
+  },
+  {
+    "Code": "0035",
+    "Name": "逆相序试验",
+    "JCtype": 0,
+    "OrderIndex": 35
+  },
+  {
+    "Code": "0036",
+    "Name": "接地故障试验(仅对三相四线互感器接入电能表)",
+    "JCtype": 0,
+    "OrderIndex": 36
+  },
+  {
+    "Code": "0037",
+    "Name": "自热试验",
+    "JCtype": 0,
+    "OrderIndex": 37
+  },
+  {
+    "Code": "0038",
+    "Name": "耐受长期过电流试验",
+    "JCtype": 0,
+    "OrderIndex": 38
+  },
+  {
+    "Code": "0039",
+    "Name": "环境温度对时钟准确度的影响",
+    "JCtype": 0,
+    "OrderIndex": 39
+  },
+  {
+    "Code": "0040",
+    "Name": "电压不平衡实验",
+    "JCtype": 0,
+    "OrderIndex": 40
+  },
+  {
+    "Code": "0041",
+    "Name": "电子指示显示器电能示值组合误差",
+    "JCtype": 0,
+    "OrderIndex": 41
+  },
+  {
+    "Code": "0042",
+    "Name": "多费率计度器示值误差试验",
+    "JCtype": 0,
+    "OrderIndex": 42
+  },
+  {
+    "Code": "0048",
+    "Name": "耐受长期过电压试验（原：短时过电压）",
+    "JCtype": 0,
+    "OrderIndex": 48
+  },
+  {
+    "Code": "0049",
+    "Name": "直流和偶次谐波-半波整流波形试验",
+    "JCtype": 0,
+    "OrderIndex": 49
+  },
+  {
+    "Code": "0051",
+    "Name": "电源电压影响试验",
+    "JCtype": 0,
+    "OrderIndex": 51
+  },
+  {
+    "Code": "0052",
+    "Name": "辅助电源电压改变试验",
+    "JCtype": 0,
+    "OrderIndex": 52
+  },
+  {
+    "Code": "0057",
+    "Name": "重复性试验",
+    "JCtype": 0,
+    "OrderIndex": 57
+  },
+  {
+    "Code": "0058",
+    "Name": "负载不平衡试验",
+    "JCtype": 0,
+    "OrderIndex": 58
+  },
+  {
+    "Code": "0059",
+    "Name": "电流和电压电路中谐波-方顶波波形试验",
+    "JCtype": 0,
+    "OrderIndex": 59
+  },
+  {
+    "Code": "0060",
+    "Name": "电流和电压电路中谐波-尖顶波波形试验",
+    "JCtype": 0,
+    "OrderIndex": 60
+  },
+  {
+    "Code": "0061",
+    "Name": "高次谐波试验",
+    "JCtype": 0,
+    "OrderIndex": 61
+  },
+  {
+    "Code": "0062",
+    "Name": "负载电流快速改变试验",
+    "JCtype": 0,
+    "OrderIndex": 62
+  },
+  {
+    "Code": "0063",
+    "Name": "谐波电能准确度试验",
+    "JCtype": 0,
+    "OrderIndex": 63
+  },
+  {
+    "Code": "0064",
+    "Name": "谐波测量准确度试验",
+    "JCtype": 0,
+    "OrderIndex": 64
+  },
+  {
+    "Code": "0065",
+    "Name": "剩余电流准确度试验",
+    "JCtype": 0,
+    "OrderIndex": 65
+  },
+  {
+    "Code": "0066",
+    "Name": "储能器件放电试验",
+    "JCtype": 0,
+    "OrderIndex": 66
+  },
+  {
+    "Code": "0067",
+    "Name": "辅助装置工作试验",
+    "JCtype": 0,
+    "OrderIndex": 67
+  },
+  {
+    "Code": "0068",
+    "Name": "采用备用电源工作的时钟试验",
+    "JCtype": 0,
+    "OrderIndex": 68
+  },
+  {
+    "Code": "0069",
+    "Name": "电压暂降和短时中断试验",
+    "JCtype": 0,
+    "OrderIndex": 69
+  },
+  {
+    "Code": "0071",
+    "Name": "潮流方向快速改变试验(正反向电能同时加)",
+    "JCtype": 0,
+    "OrderIndex": 71
+  },
+  {
+    "Code": "0072",
+    "Name": "高次谐波试验(基波)",
+    "JCtype": 0,
+    "OrderIndex": 72
+  },
+  {
+    "Code": "0073",
+    "Name": "电能表常数试验(关口表新)",
+    "JCtype": 0,
+    "OrderIndex": 73
+  },
+  {
+    "Code": "0074",
+    "Name": "电压和电流线路中的谐波分量试验（5次谐波）基波调节版本",
+    "JCtype": 0,
+    "OrderIndex": 74
+  },
+  {
+    "Code": "0075",
+    "Name": "电流电路中的奇次谐波试验（45°相位触发波形）",
+    "JCtype": 0,
+    "OrderIndex": 75
+  },
+  {
+    "Code": "0076",
+    "Name": "电流电路中的奇次谐波试验（135°相位触发波形）",
+    "JCtype": 0,
+    "OrderIndex": 76
+  },
+  {
+    "Code": "0077",
+    "Name": "基本误差试验-基波无功",
+    "JCtype": 0,
+    "OrderIndex": 77
+  },
+  {
+    "Code": "0084",
+    "Name": "动态负载试验",
+    "JCtype": 0,
+    "OrderIndex": 84
+  },
+  {
+    "Code": "0085",
+    "Name": "误差线性度试验",
+    "JCtype": 0,
+    "OrderIndex": 85
+  },
+  {
+    "Code": "0086",
+    "Name": "小电流长期重复性试验",
+    "JCtype": 0,
+    "OrderIndex": 86
+  },
+  {
+    "Code": "0087",
+    "Name": "最大电流拉合闸测试",
+    "JCtype": 0,
+    "OrderIndex": 87
+  },
+  {
+    "Code": "0088",
+    "Name": "电能表过流事件试验（698）",
+    "JCtype": 0,
+    "OrderIndex": 88
+  },
+  {
+    "Code": "0089",
+    "Name": "电能表过功率事件试验（698）",
+    "JCtype": 0,
+    "OrderIndex": 89
+  },
+  {
+    "Code": "0090",
+    "Name": "通信模块接口带载能力试验",
+    "JCtype": 0,
+    "OrderIndex": 90
+  },
+  {
+    "Code": "0091",
+    "Name": "通信模块互换能力试验",
+    "JCtype": 0,
+    "OrderIndex": 91
+  },
+  {
+    "Code": "0092",
+    "Name": "电流回路阻抗均值试验",
+    "JCtype": 0,
+    "OrderIndex": 92
+  },
+  {
+    "Code": "0093",
+    "Name": "大电流对电流回路阻抗影响试验",
+    "JCtype": 0,
+    "OrderIndex": 93
+  },
+  {
+    "Code": "0094",
+    "Name": "电表清零（698）",
+    "JCtype": 1,
+    "OrderIndex": 94
+  },
+  {
+    "Code": "0095",
+    "Name": "密钥更新试验",
+    "JCtype": 1,
+    "OrderIndex": 95
+  },
+  {
+    "Code": "0096",
+    "Name": "跳合闸（698）",
+    "JCtype": 1,
+    "OrderIndex": 96
+  },
+  {
+    "Code": "0097",
+    "Name": "电能比较--宁波伟吉【特殊】（645）",
+    "JCtype": 0,
+    "OrderIndex": 97
+  },
+  {
+    "Code": "0098",
+    "Name": "谐波自定义测试--宁波伟吉【特殊】（645）",
+    "JCtype": 0,
+    "OrderIndex": 98
+  },
+  {
+    "Code": "0099",
+    "Name": "安全认证试验(698)",
+    "JCtype": 1,
+    "OrderIndex": 99
+  },
+  {
+    "Code": "0101",
+    "Name": "费控功能试验(设置囤积金额)",
+    "JCtype": 1,
+    "OrderIndex": 101
+  },
+  {
+    "Code": "0102",
+    "Name": "费控功能试验(设置透支金额)",
+    "JCtype": 1,
+    "OrderIndex": 102
+  },
+  {
+    "Code": "0103",
+    "Name": "费控功能试验(设置结算日)",
+    "JCtype": 1,
+    "OrderIndex": 103
+  },
+  {
+    "Code": "0104",
+    "Name": "费控功能试验(设置日时段数)",
+    "JCtype": 1,
+    "OrderIndex": 104
+  },
+  {
+    "Code": "0105",
+    "Name": "费控功能试验(设置费率)",
+    "JCtype": 1,
+    "OrderIndex": 105
+  },
+  {
+    "Code": "0106",
+    "Name": "费控功能试验(设置备用套费率)",
+    "JCtype": 1,
+    "OrderIndex": 106
+  },
+  {
+    "Code": "0107",
+    "Name": "费控功能试验(钱包初始化(本地))",
+    "JCtype": 1,
+    "OrderIndex": 107
+  },
+  {
+    "Code": "0108",
+    "Name": "费控功能试验(设置报警金额(本地))",
+    "JCtype": 1,
+    "OrderIndex": 108
+  },
+  {
+    "Code": "0109",
+    "Name": "设置备用套阶梯值（本地）",
+    "JCtype": 1,
+    "OrderIndex": 109
+  },
+  {
+    "Code": "0110",
+    "Name": "通信测试试验(设置表号/表地址(698))",
+    "JCtype": 1,
+    "OrderIndex": 110
+  },
+  {
+    "Code": "0111",
+    "Name": "时区表设置试验",
+    "JCtype": 1,
+    "OrderIndex": 111
+  },
+  {
+    "Code": "0115",
+    "Name": "通信测试试验(设置电表时间)",
+    "JCtype": 1,
+    "OrderIndex": 115
+  },
+  {
+    "Code": "0116",
+    "Name": "时钟示值误差",
+    "JCtype": 0,
+    "OrderIndex": 116
+  },
+  {
+    "Code": "0117",
+    "Name": "反向有功总电能及4费率电能",
+    "JCtype": 0,
+    "OrderIndex": 117
+  },
+  {
+    "Code": "0118",
+    "Name": "正向有功总电能及4费率电能",
+    "JCtype": 0,
+    "OrderIndex": 118
+  },
+  {
+    "Code": "0120",
+    "Name": "报警",
+    "JCtype": 1,
+    "OrderIndex": 120
+  },
+  {
+    "Code": "0121",
+    "Name": "载波测试(HPLC)",
+    "JCtype": 2,
+    "OrderIndex": 121
+  },
+  {
+    "Code": "0122",
+    "Name": "物联表功耗试验",
+    "JCtype": 0,
+    "OrderIndex": 122
+  },
+  {
+    "Code": "0123",
+    "Name": "仪表启动",
+    "JCtype": 0,
+    "OrderIndex": 123
+  },
+  {
+    "Code": "0124",
+    "Name": "严重电压改变",
+    "JCtype": 0,
+    "OrderIndex": 124
+  },
+  {
+    "Code": "0125",
+    "Name": "GPS电表当前时间",
+    "JCtype": 1,
+    "OrderIndex": 125
+  },
+  {
+    "Code": "0126",
+    "Name": "电能法测需量",
+    "JCtype": 0,
+    "OrderIndex": 126
+  },
+  {
+    "Code": "0127",
+    "Name": "试验前电能手动填写",
+    "JCtype": 0,
+    "OrderIndex": 127
+  },
+  {
+    "Code": "0128",
+    "Name": "试验后电能手动填写",
+    "JCtype": 0,
+    "OrderIndex": 128
+  },
+  {
+    "Code": "0129",
+    "Name": "手动输入电能常数校核",
+    "JCtype": 0,
+    "OrderIndex": 129
+  },
+  {
+    "Code": "0141",
+    "Name": "计度器示值组合误差试验（加密机）5 费率",
+    "JCtype": 0,
+    "OrderIndex": 141
+  },
+  {
+    "Code": "0142",
+    "Name": "计度器示值组合误差试验(加密机) 设置费率时段",
+    "JCtype": 0,
+    "OrderIndex": 142
+  },
+  {
+    "Code": "1001",
+    "Name": "外观、标志、通电检查",
+    "JCtype": 2,
+    "OrderIndex": 1001
+  },
+  {
+    "Code": "1002",
+    "Name": "工频耐压",
+    "JCtype": 2,
+    "OrderIndex": 1002
+  },
+  {
+    "Code": "1003",
+    "Name": "剩余电量递减准确度",
+    "JCtype": 1,
+    "OrderIndex": 1003
+  },
+  {
+    "Code": "1004",
+    "Name": "读取费率及日时段表数据",
+    "JCtype": 2,
+    "OrderIndex": 1004
+  },
+  {
+    "Code": "1005",
+    "Name": "轮显设置",
+    "JCtype": 2,
+    "OrderIndex": 1005
+  },
+  {
+    "Code": "1006",
+    "Name": "读取日时段表数据",
+    "JCtype": 2,
+    "OrderIndex": 1006
+  },
+  {
+    "Code": "1007",
+    "Name": "读取年时区表",
+    "JCtype": 2,
+    "OrderIndex": 1007
+  },
+  {
+    "Code": "1008",
+    "Name": "设置备用套年时区表",
+    "JCtype": 1,
+    "OrderIndex": 1008
+  },
+  {
+    "Code": "1009",
+    "Name": "设置备用套年时区表切换时间",
+    "JCtype": 1,
+    "OrderIndex": 1009
+  },
+  {
+    "Code": "1010",
+    "Name": "设置备用套日时段表",
+    "JCtype": 1,
+    "OrderIndex": 1010
+  },
+  {
+    "Code": "1011",
+    "Name": "设置备用套日时段表切换时间",
+    "JCtype": 1,
+    "OrderIndex": 1011
+  },
+  {
+    "Code": "1012",
+    "Name": "抄读备用套日时段表",
+    "JCtype": 2,
+    "OrderIndex": 1012
+  },
+  {
+    "Code": "1013",
+    "Name": "设置日时段表数",
+    "JCtype": 1,
+    "OrderIndex": 1013
+  },
+  {
+    "Code": "1014",
+    "Name": "设置日时段数",
+    "JCtype": 1,
+    "OrderIndex": 1014
+  },
+  {
+    "Code": "1015",
+    "Name": "设置费率数",
+    "JCtype": 1,
+    "OrderIndex": 1015
+  },
+  {
+    "Code": "1016",
+    "Name": "四川水投密钥更新密钥恢复",
+    "JCtype": 1,
+    "OrderIndex": 1016
+  },
+  {
+    "Code": "1017",
+    "Name": "四川水投钱包初始化",
+    "JCtype": 1,
+    "OrderIndex": 1017
+  },
+  {
+    "Code": "1018",
+    "Name": "四川水投电表清零",
+    "JCtype": 1,
+    "OrderIndex": 1018
+  },
+  {
+    "Code": "1019",
+    "Name": "读取费率数",
+    "JCtype": 2,
+    "OrderIndex": 1019
+  },
+  {
+    "Code": "1062",
+    "Name": "负载电流快速改变试验(手动输入起始结束电能)",
+    "JCtype": 0,
+    "OrderIndex": 1062
+  },
+  {
+    "Code": "1110",
+    "Name": "通信规约一致性检查",
+    "JCtype": 2,
+    "OrderIndex": 1110
+  },
+  {
+    "Code": "1111",
+    "Name": "电能量组合一致性试验",
+    "JCtype": 2,
+    "OrderIndex": 1111
+  },
+  {
+    "Code": "1112",
+    "Name": "交流电压试验",
+    "JCtype": 2,
+    "OrderIndex": 1112
+  },
+  {
+    "Code": "1113",
+    "Name": "接线检查试验",
+    "JCtype": 2,
+    "OrderIndex": 1113
+  },
+  {
+    "Code": "1114",
+    "Name": "瞬时冻结试验",
+    "JCtype": 2,
+    "OrderIndex": 1114
+  },
+  {
+    "Code": "1115",
+    "Name": "抄电能",
+    "JCtype": 2,
+    "OrderIndex": 1115
+  },
+  {
+    "Code": "1116",
+    "Name": "抄电能2",
+    "JCtype": 2,
+    "OrderIndex": 1116
+  },
+  {
+    "Code": "1117",
+    "Name": "协议一致性试验[特殊需求版]",
+    "JCtype": 2,
+    "OrderIndex": 1117
+  },
+  {
+    "Code": "1118",
+    "Name": "芯片ID合法性认证",
+    "JCtype": 2,
+    "OrderIndex": 1118
+  },
+  {
+    "Code": "1120",
+    "Name": "协议一致性试验(河南需求)",
+    "JCtype": 2,
+    "OrderIndex": 1120
+  },
+  {
+    "Code": "1210",
+    "Name": "载波测试(手动升源)",
+    "JCtype": 2,
+    "OrderIndex": 1210
+  },
+  {
+    "Code": "2001",
+    "Name": "基本误差试验-抄电能",
+    "JCtype": 0,
+    "OrderIndex": 2001
+  },
+  {
+    "Code": "2002",
+    "Name": "走字实验",
+    "JCtype": 0,
+    "OrderIndex": 2002
+  },
+  {
+    "Code": "2601",
+    "Name": "固有误差(26版596)",
+    "JCtype": 0,
+    "OrderIndex": 2601
+  },
+  {
+    "Code": "2602",
+    "Name": "潜动试验(26版596)",
+    "JCtype": 0,
+    "OrderIndex": 2602
+  },
+  {
+    "Code": "2603",
+    "Name": "起动试验(26版596)",
+    "JCtype": 0,
+    "OrderIndex": 2603
+  },
+  {
+    "Code": "2604",
+    "Name": "仪表常数(26版596)",
+    "JCtype": 0,
+    "OrderIndex": 2604
+  },
+  {
+    "Code": "2605",
+    "Name": "时间(时刻)示值误差(26版596)",
+    "JCtype": 0,
+    "OrderIndex": 2605
+  },
+  {
+    "Code": "2606",
+    "Name": "电能示值组合误差(26版596)",
+    "JCtype": 0,
+    "OrderIndex": 2606
+  },
+  {
+    "Code": "2607",
+    "Name": "需量误差(26版596)",
+    "JCtype": 0,
+    "OrderIndex": 2607
+  },
+  {
+    "Code": "2608",
+    "Name": "26版596剩余电能量（金额）递减准确度",
+    "JCtype": 0,
+    "OrderIndex": 2608
+  },
+  {
+    "Code": "2609",
+    "Name": "电能示值组合误差(厂内明文)",
+    "JCtype": 0,
+    "OrderIndex": 2609
+  },
+  {
+    "Code": "2610",
+    "Name": "需量误差(厂内明文)",
+    "JCtype": 0,
+    "OrderIndex": 2610
+  },
+  {
+    "Code": "2611",
+    "Name": "厂内明文设置电表时间",
+    "JCtype": 1,
+    "OrderIndex": 2611
+  },
+  {
+    "Code": "2612",
+    "Name": "26版596需量误差（无编程权限）",
+    "JCtype": 0,
+    "OrderIndex": 2612
+  },
+  {
+    "Code": "2613",
+    "Name": "26版596电能示值组合误差（无编程权限）",
+    "JCtype": 0,
+    "OrderIndex": 2613
+  },
+  {
+    "Code": "2614",
+    "Name": "需量清零(厂内明文)",
+    "JCtype": 1,
+    "OrderIndex": 2614
+  },
+  {
+    "Code": "2615",
+    "Name": "设置需量周期和滑差时间(厂内明文)",
+    "JCtype": 1,
+    "OrderIndex": 2615
+  },
+  {
+    "Code": "2616",
+    "Name": "需量清零和设置周期滑差(26版596)",
+    "JCtype": 1,
+    "OrderIndex": 2616
+  },
+  {
+    "Code": "2617",
+    "Name": "仪表常数-标准电能表法(26版596)",
+    "JCtype": 0,
+    "OrderIndex": 2617
+  },
+  {
+    "Code": "3031",
+    "Name": "快速瞬变脉冲群试验（四川电磁兼容相关试验）",
+    "JCtype": 0,
+    "OrderIndex": 3031
+  },
+  {
+    "Code": "3032",
+    "Name": "高温试验（GB/T 2423.2—2008）",
+    "JCtype": 0,
+    "OrderIndex": 3032
+  },
+  {
+    "Code": "3033",
+    "Name": "交变湿热试验（GB/T 2423.4—2008）",
+    "JCtype": 0,
+    "OrderIndex": 3033
+  },
+  {
+    "Code": "3034",
+    "Name": "低温试验（GB/T 2423.1—2008）",
+    "JCtype": 0,
+    "OrderIndex": 3034
+  },
+  {
+    "Code": "3035",
+    "Name": "跳合闸试验（继电器版）",
+    "JCtype": 0,
+    "OrderIndex": 3035
+  },
+  {
+    "Code": "3036",
+    "Name": "极限工作环境试验",
+    "JCtype": 0,
+    "OrderIndex": 3036
+  },
+  {
+    "Code": "3037",
+    "Name": "射频电磁场试验",
+    "JCtype": 0,
+    "OrderIndex": 3037
+  },
+  {
+    "Code": "3038",
+    "Name": "高温试验(前)",
+    "JCtype": 0,
+    "OrderIndex": 3038
+  },
+  {
+    "Code": "3039",
+    "Name": "高温试验(后)",
+    "JCtype": 0,
+    "OrderIndex": 3039
+  },
+  {
+    "Code": "3040",
+    "Name": "低温试验(前)",
+    "JCtype": 0,
+    "OrderIndex": 3040
+  },
+  {
+    "Code": "3041",
+    "Name": "低温试验(后)",
+    "JCtype": 0,
+    "OrderIndex": 3041
+  },
+  {
+    "Code": "3042",
+    "Name": "交变湿热(前)",
+    "JCtype": 0,
+    "OrderIndex": 3042
+  },
+  {
+    "Code": "3043",
+    "Name": "交变湿热(后)",
+    "JCtype": 0,
+    "OrderIndex": 3043
+  },
+  {
+    "Code": "3044",
+    "Name": "外置表跳合闸信号检测",
+    "JCtype": 0,
+    "OrderIndex": 3044
+  },
+  {
+    "Code": "3045",
+    "Name": "过负载耐受能力（负荷开关耐受过电流试验）",
+    "JCtype": 0,
+    "OrderIndex": 3045
+  },
+  {
+    "Code": "3046",
+    "Name": "浪涌试验（四川计量中心）",
+    "JCtype": 0,
+    "OrderIndex": 3046
+  },
+  {
+    "Code": "7001",
+    "Name": "防尘试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7001
+  },
+  {
+    "Code": "7002",
+    "Name": "防水试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7002
+  },
+  {
+    "Code": "7003",
+    "Name": "外部工频磁场干扰试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7003
+  },
+  {
+    "Code": "7004",
+    "Name": "长期过电压试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7004
+  },
+  {
+    "Code": "7005",
+    "Name": "极限工作环境试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7005
+  },
+  {
+    "Code": "7006",
+    "Name": "冲击试验前误差/冲击试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7006
+  },
+  {
+    "Code": "7008",
+    "Name": "振动试验前误差/振动试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7008
+  },
+  {
+    "Code": "7009",
+    "Name": "交变湿热试验前误差/交变湿热试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7009
+  },
+  {
+    "Code": "7010",
+    "Name": "短时过电流试验前误差/短时过电流试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7010
+  },
+  {
+    "Code": "7011",
+    "Name": "低温试验前误差/低温试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7011
+  },
+  {
+    "Code": "7012",
+    "Name": "高温试验前误差/高温试验后误差(宁夏流水线配合做的试验)",
+    "JCtype": 0,
+    "OrderIndex": 7012
+  },
+  {
+    "Code": "8888",
+    "Name": "读取电能表地址（skills测试）",
+    "JCtype": 2,
+    "OrderIndex": 8888
+  },
+  {
+    "Code": "9121",
+    "Name": "微功率无线载波测试(Wireless)",
+    "JCtype": 2,
+    "OrderIndex": 9121
+  },
+  {
+    "Code": "9992",
+    "Name": "需量周期示值误差测试（黑龙江国外关口表专用，采用月末清零的方式）",
+    "JCtype": 0,
+    "OrderIndex": 9992
+  },
+  {
+    "Code": "9993",
+    "Name": "电表清零（黑龙江国外关口表专用）",
+    "JCtype": 1,
+    "OrderIndex": 9993
+  },
+  {
+    "Code": "9994",
+    "Name": "吉林载波通信",
+    "JCtype": 2,
+    "OrderIndex": 9994
+  },
+  {
+    "Code": "9995",
+    "Name": "吉林外观检查",
+    "JCtype": 2,
+    "OrderIndex": 9995
+  },
+  {
+    "Code": "9996",
+    "Name": "吉林起动试验",
+    "JCtype": 0,
+    "OrderIndex": 9996
+  },
+  {
+    "Code": "9997",
+    "Name": "密钥更新（公转私）（698）",
+    "JCtype": 1,
+    "OrderIndex": 9997
+  },
+  {
+    "Code": "9998",
+    "Name": "密钥更新（私转公）（698）",
+    "JCtype": 1,
+    "OrderIndex": 9998
+  }
+]
